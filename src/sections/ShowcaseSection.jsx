@@ -7,9 +7,9 @@ gsap.registerPlugin(ScrollTrigger);
 
 const AppShowcase = () => {
   const sectionRef = useRef(null);
-  const rydeRef = useRef(null);
-  const libraryRef = useRef(null);
-  const ycDirectoryRef = useRef(null);
+  const signalistRef = useRef(null);
+  const devRef = useRef(null);
+  const jokeRef = useRef(null);
 
   useGSAP(() => {
     // Animation for the main section
@@ -20,7 +20,7 @@ const AppShowcase = () => {
     );
 
     // Animations for each app showcase
-    const cards = [rydeRef.current, libraryRef.current, ycDirectoryRef.current];
+    const cards = [signalistRef.current, devRef.current, jokeRef.current];
 
     cards.forEach((card, index) => {
       gsap.fromTo(
@@ -47,39 +47,42 @@ const AppShowcase = () => {
     <div id="work" ref={sectionRef} className="app-showcase">
       <div className="w-full">
         <div className="showcaselayout">
-          <div ref={rydeRef} className="first-project-wrapper">
-            <div className="image-wrapper">
-              <img src="/images/project1.png" alt="Ryde App Interface" />
-            </div>
-            <div className="text-content">
-              <h2>
-                On-Demand Rides Made Simple with a Powerful, User-Friendly App
-                called Ryde
-              </h2>
-              <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
-                user-friendly experience.
-              </p>
-            </div>
+          <div ref={signalistRef} className="first-project-wrapper">
+            <a href="https://signalist-stock-app-tracker.vercel.app">
+              <div className="image-wrapper">
+                <img src="/images/project1.png" alt="Signalist Interface" />
+              </div>
+              <div className="text-content">
+                <h2>
+                  Track live stock prices, receive personalized alerts, and
+                  explore detailed company insights.
+                </h2>
+                <p className="text-white-50 md:text-xl">
+                  An app built with Nextjs, inngest,better auth, shadcn, mongodb
+                  for a great full-stack experience
+                </p>
+              </div>
+            </a>
           </div>
 
           <div className="project-list-wrapper overflow-hidden">
-            <div className="project" ref={libraryRef}>
-              <div className="image-wrapper bg-[#FFEFDB]">
-                <img
-                  src="/images/project2.png"
-                  alt="Library Management Platform"
-                />
+            <a href="https://dev-event-portfolio.vercel.app">
+              <div className="project" ref={devRef}>
+                <div className="image-wrapper bg-[#FFEFDB]">
+                  <img src="/images/project2.png" alt="Dev Event" />
+                </div>
+                <h2>A Developer Event Platform</h2>
               </div>
-              <h2>The Library Management Platform</h2>
-            </div>
+            </a>
 
-            <div className="project" ref={ycDirectoryRef}>
-              <div className="image-wrapper bg-[#FFE7EB]">
-                <img src="/images/project3.png" alt="YC Directory App" />
+            <a href="https://ai-joke-generator-risus.vercel.app">
+              <div className="project" ref={jokeRef}>
+                <div className="image-wrapper bg-[#FFE7EB]">
+                  <img src="/images/project3.png" alt="Joke App" />
+                </div>
+                <h2>An AI Joke Generator App</h2>
               </div>
-              <h2>YC Directory - A Startup Showcase App</h2>
-            </div>
+            </a>
           </div>
         </div>
       </div>

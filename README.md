@@ -1,142 +1,75 @@
-<div align="center">
-  <br />
-    <a href="https://www.youtube.com/watch?v=E-fdPfRxkzQ" target="_blank">
-      <img src="public/images/readme.png" alt="Project Banner">
-    </a>
-  <br />
+# 🚀 Akoji Praise | 3D Portfolio 🚀
 
-  <div>
-    <img src="https://img.shields.io/badge/-Three.js-black?style=for-the-badge&logo=three.js&logoColor=white" />
-    <img src="https://img.shields.io/badge/-GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  </div>
+Welcome to my personal portfolio! This is a highly interactive, 3D-animated personal website designed to showcase my skills, projects, and professional background. It features smooth camera transitions, interactive 3D elements, and a modern, responsive design.
 
-  <h3 align="center">Interactive 3D Portfolio Website</h3>
-
-   <div align="center">
-     Build this project step by step with our detailed tutorial on <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
-    </div>
-</div>
-
-## 📋 <a name="table">Table of Contents</a>
+## 📋 Table of Contents
 
 1. 🤖 [Introduction](#introduction)
 2. ⚙️ [Tech Stack](#tech-stack)
 3. 🔋 [Features](#features)
 4. 🤸 [Quick Start](#quick-start)
-5. 🔗 [Assets & Snippets](#links)
-6. 🚀 [More](#more)
-
-## ⚠️ Tutorial
-
-This repository contains the code corresponding to an in-depth tutorial available on our YouTube channel, <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a>.
-
-If you prefer visual learning, this is the perfect resource for you. Follow our tutorial to learn how to build projects like these step-by-step in a beginner-friendly manner!
-
-<a href="https://www.youtube.com/watch?v=E-fdPfRxkzQ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/1736fca5-a031-4854-8c09-bc110e3bc16d" /></a>
+5. 🔗 [Projects](#projects)
 
 ## <a name="introduction">🤖 Introduction</a>
 
-The 3D Portfolio project is a highly engaging personal website that features animated 3D scenes, smooth camera transitions, interactive model showcases, and responsive design. It’s ideal for developers, designers, or freelancers looking to stand out in the digital crowd.
+I'm **Akoji Praise**, a passionate Full-stack Developer based in Nigeria. I specialize in building high-performance, visually stunning digital solutions that drive impact. With a deep focus on clean, efficient code and a keen eye for detail, I aim to turn complex ideas into seamless user experiences.
 
-If you're getting started and need assistance or face any bugs, join our active Discord community with over **50k+** members. It's a place where people help each other out.
-
-<a href="https://discord.com/invite/n6EdbFJ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/618f4872-1e10-42da-8213-1d69e486d02e" /></a>
+This portfolio is a reflection of my technical journey, featuring cutting-edge technologies like Three.js for 3D interactions and GSAP for fluid animations.
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>
 
-- Three.js
-- React Three Fiber
-- Drei
-- GSAP
-- Tailwind CSS
-- Vite
-- React 19
+I use a modern and robust stack to build scalable applications:
+
+- **Frontend:** React.js, Next.js, Tailwind CSS, TypeScript
+- **3D & Animation:** Three.js, React Three Fiber, GSAP
+- **Backend & Database:** Node.js, Express.js, MongoDB, Firebase
+- **Tools:** Git, Vite, Zustand
 
 ## <a name="features">🔋 Features</a>
 
-### Features of the 3D Portfolio Project
-
-👉 Animated 3D models and reveal animations
-
-👉 Realistic lighting and shadows
-
-👉 GSAP-powered scroll interactions
-
-👉 Responsive design with Tailwind CSS and Flexbox/Grid
-
-👉 Micro Interactions
-
-👉 Multi-section layout (About, Projects, Contact)
-
-👉 Mobile optimized 3D experience
-
-and many more, including code architecture and reusability.
+- **Interactive 3D Elements:** Engaging 3D scenes and models that respond to user interaction.
+- **GSAP Animations:** Fluid, high-performance scroll-triggered animations.
+- **Dynamic Project Showcase:** A detailed look at my latest work with live links.
+- **Responsive Design:** Optimized for all devices, from mobile phones to large desktops.
+- **Modern UI/UX:** A sleek, professional aesthetic using custom CSS and glassmorphism.
 
 ## <a name="quick-start">🤸 Quick Start</a>
 
-Follow these steps to set up the project locally on your machine.
+If you'd like to run this project locally, follow these steps:
 
 **Prerequisites**
 
-Make sure you have the following installed on your machine:
-
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en)
-- [npm](https://www.npmjs.com/) (Node Package Manager)
-
-**Cloning the Repository**
-
-```bash
-git clone https://github.com/adrianhajdin/3d-portfolio.git
-cd 3d-portfolio
-```
+- [Node.js](https://nodejs.org/) installed
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
 
 **Installation**
 
-Install the project dependencies using npm:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/3d-portfolio.git
+   cd 3d-portfolio
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Create a `.env` file in the root directory and add your EmailJS credentials:
+   ```env
+   VITE_APP_EMAILJS_SERVICE_ID=your_service_id
+   VITE_APP_EMAILJS_TEMPLATE_ID=your_template_id
+   VITE_APP_EMAILJS_PUBLIC_KEY=your_public_key
+   ```
+4. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-```bash
-npm install
-```
+## <a name="projects">🔗 Featured Projects</a>
 
-**Set Up Environment Variables**
+- **Signalist:** Live stock price tracker with personalized alerts. [Visit Live](https://signalist-stock-app-tracker.vercel.app)
+- **Dev Event:** A comprehensive platform for developer events. [Visit Live](https://dev-event-portfolio.vercel.app)
+- **AI Joke Generator:** An AI-powered fun app for generating jokes on the fly. [Visit Live](https://ai-joke-generator-risus.vercel.app/)
 
-Create a new file named `.env` in the root of your project and add the following content:
+---
 
-```env
-VITE_APP_EMAILJS_SERVICE_ID=
-VITE_APP_EMAILJS_TEMPLATE_ID=
-VITE_APP_EMAILJS_PUBLIC_KEY=
-```
-
-Replace the placeholder values with your actual **[EmailJS](https://www.emailjs.com/)** credentials.
-
-**Running the Project**
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:5173](http://localhost:5173/) in your browser to view the project.
-
-
-## <a name="links">🔗 Assets and Snippets</a>
-
-Assets and snippets used in the project can be found in the **[video kit](https://jsm.dev/pfolio25-kit)**.
-
-<a href="https://jsm.dev/pfolio25-kit" target="_blank">
-  <img src="public/images/readme-video-kit.png" alt="Video Kit Banner">
-</a>
-
-
-## <a name="more">🚀 More</a>
-
-**Advance your skills with JSM Pro Courses**
-
-Enjoyed creating this project? Dive deeper into our PRO courses for a richer learning adventure. They're packed with
-detailed explanations, cool features, and exercises to boost your skills. Give it a go!
-
-<a href="https://beta.jsmastery.pro/" target="_blank">
-  <img src="public/images/readme-bottom.png" alt="Project Banner">
-</a>
+Built with 💻 and ☕ by **Akoji Praise**.
